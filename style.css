@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+header {
+  padding: 20px;
+  background: #2b3a67;
+  color: white;
+  text-align: center;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.card.blue { background: #d0e2ff; }
+.card.red { background: #ffdad6; }
+.card.green { background: #d6ffe1; }
+
+.camera-section {
+  padding: 20px;
+}
+
+.cameras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.camera {
+  background: #e9ecef;
+  padding: 10px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.camera.alert {
+  border: 2px solid red;
+}
+
+.camera .label {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background: red;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.feed {
+  height: 120px;
+  background: #333;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.status {
+  font-size: 14px;
+}
+
+.online { color: green; }
+.offline { color: red; }
+
+.alerts {
+  padding: 20px;
+}
+
+.alert-item {
+  background: white;
+  border-left: 5px solid red;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 3px rgba(0,0,0,0.1);
+}
+
+.badge {
+  padding: 3px 6px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.medium { background: orange; color: white; }
+.high { background: red; color: white; }
+.pending { background: gray; color: white; }
+.processing { background: blue; color: white; }
+
+button {
+  padding: 6px 12px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #2b3a67;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1f2d50;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #f1f1f1;
+}

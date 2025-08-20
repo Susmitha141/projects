@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Surveillance Control Center</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Smart Surveillance Control Center</h1>
+    <p>AI-powered waste monitoring and violation detection system</p>
+  </header>
+
+  <section class="stats">
+    <div class="card blue">
+      <h2>Camera Network</h2>
+      <p><strong>12/15</strong><br>80% Uptime</p>
+    </div>
+    <div class="card red">
+      <h2>Active Alerts</h2>
+      <p><strong id="alertCount">2</strong><br>Requires Attention</p>
+    </div>
+    <div class="card">
+      <h2>Processed Today</h2>
+      <p><strong>47</strong><br>+12% vs yesterday</p>
+    </div>
+    <div class="card">
+      <h2>Officers On Duty</h2>
+      <p><strong>8</strong><br>All Active</p>
+    </div>
+    <div class="card green">
+      <h2>System Health</h2>
+      <p><strong>98.7%</strong><br>Optimal</p>
+    </div>
+  </section>
+
+  <section class="camera-section">
+    <h2>Live Camera Feeds</h2>
+    <div class="cameras">
+      <div class="camera alert">
+        <p class="label">⚠️ Alert</p>
+        <div class="feed">CAM-001<br><small>Central Park - Zone A</small></div>
+        <p class="status online">🟢 Online</p>
+      </div>
+      <div class="camera">
+        <div class="feed">CAM-002<br><small>Main Street - Corner 3rd</small></div>
+        <p class="status online">🟢 Online</p>
+      </div>
+      <div class="camera alert">
+        <p class="label">⚠️ Alert</p>
+        <div class="feed">CAM-003<br><small>Main Street - Corner 5th</small></div>
+        <p class="status online">🟢 Online</p>
+      </div>
+      <div class="camera">
+        <div class="feed">CAM-004<br><small>City Hall Plaza</small></div>
+        <p class="status offline">🔴 Offline</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alerts">
+    <h2>🚨 Active Alerts</h2>
+    <div class="alert-item">
+      <p><strong>Littering</strong> – CAM-001 – <span class="badge medium">MEDIUM</span> <span class="badge pending">pending</span></p>
+      <button onclick="issueFine('CAM-001')">Issue Fine</button>
+    </div>
+    <div class="alert-item">
+      <p><strong>Improper Disposal</strong> – CAM-003 – <span class="badge high">HIGH</span> <span class="badge processing">processing</span></p>
+      <button onclick="issueFine('CAM-003')">Issue Fine</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Smart Surveillance</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
